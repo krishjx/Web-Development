@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Text and List Properties</title>
+    
+    <style>
+        /* General Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightyellow;
+            margin: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        h2 {
+            color: darkred;
+        }
+
+        /* CSS TEXT PROPERTIES */
+
+        .text {
+            color: blue;
+            text-align: justify;
+            text-decoration: underline;
+            text-transform: capitalize;
+            text-indent: 50px;
+            line-height: 2;
+            letter-spacing: 2px;
+            word-spacing: 5px;
+            text-shadow: 2px 2px 3px gray;
+            width: 80%;
+            background-color: white;
+            padding: 15px;
+        }
+
+       
+
+        /* CSS LIST PROPERTIES */
+
+        ul {
+            list-style-type: square;
+            list-style-position: inside;
+        }
+
+        ol {
+            list-style-type: upper-roman;
+            list-style-position: outside;
+        }
+
+        .image-list {
+            list-style-image: url("bullet.png");
+        }
+
+        .custom-list {
+            list-style: circle inside;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Text and List Properties</h1>
+
+    <hr>
+
+    <h2>1. CSS Text Properties</h2>
+
+    <p class="text">
+        CSS text properties are used to change the appearance,
+        alignment, spacing and decoration of text on a webpage.
+        They make the webpage attractive and easy to read.
+    </p>
+
+    <hr>
+
+    <h2>2. CSS List Properties</h2>
+
+    <h3>List Style Type (Square)</h3>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <h3>List Style Type (Upper Roman)</h3>
+    <ol>
+        <li>Computer</li>
+        <li>Internet</li>
+        <li>Programming</li>
+    </ol>
+
+
+
+
+    <h3>List Style Image</h3>
+    <ul class="image-list">
+        <li>Apple</li>
+        <li>Mango</li>
+        <li>Orange</li>
+    </ul>
+
+    <h3>List Style Shorthand</h3>
+    <ul class="custom-list">
+        <li>Web Designing</li>
+        <li>Web Development</li>
+        <li>Web Technology</li>
+    </ul>
+
+    <hr>
+    <a href="/Web-Development/01_HTML/College/intro_to_css/type_of_css.html">Back</a>
+
+</body>
+</html>
+
