@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+
+    <script>
+        function validateForm() {
+
+            var email = document.getElementById("email").value;
+            var phone = document.getElementById("phone").value;
+
+            // Email Validation
+            var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!emailPattern.test(email)) {
+                alert("Please enter a valid Email ID");
+                return false;
+            }
+
+            // Phone Number Validation
+            var phonePattern = /^[0-9]{10}$/;
+
+            if (!phonePattern.test(phone)) {
+                alert("Phone number must contain exactly 10 digits");
+                return false;
+            }
+
+            alert("Registration Successful!");
+            return true;
+        }
+    </script>
+
+</head>
+
+<body>
+
+<table border="1" cellspacing="0" width="850" height="600">
+
+    <tr bgcolor="#8E7AB5" align="center">
+        <td>
+            <a href="https://recbanda.ac.in">
+                <img src="https://recbanda.ac.in/public/uploads/2016/11/about_logo.png"
+                alt="College Logo" width="100" height="100">
+            </a>
+        </td>
+
+        <td colspan="4">
+            <h1>Rajkiya Engineering College, Banda</h1>
+        </td>
+    </tr>
+
+    <tr bgcolor="#E6DDF2" align="center">
+        <td><a href="index.html">Home</a></td>
+        <td><a href="login.html">Login</a></td>
+        <td><a href="registration.html">Registration</a></td>
+        <td><a href="catalogue.html">Catalogue</a></td>
+        <td><a href="cart.html">Cart</a></td>
+    </tr>
+
+    <tr align="center">
+        <td colspan="5" style="background-image: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), url('https://recbanda.ac.in/public/uploads/2016/11/about_logo.png'); background-repeat: no-repeat; background-position: center; background-size:300px">
+   
+
+            <h1>Registration Form</h1>
+            
+
+            <fieldset style="width: fit-content; margin:0 auto;">
+
+                <form onsubmit="return validateForm()">
+
+                    <br/>
+
+                    <label for="email">Email:</label>
+                    <input type="text" id="email">
+
+                    <br/><br/>
+
+                    <label for="phone">Phone:</label>
+                    <input type="tel" id="phone">
+
+                    <br/><br/>
+
+                    <button type="submit">Submit</button>
+
+                </form>
+
+            </fieldset>
+
+        </td>
+    </tr>
+
+</table>
+<hr>
+<a href="/Web-Development/01_HTML/College/9_js.html">~Program 9</a>
+<br/>
+<a href="/Web-Development/01_HTML/College/registration.html">~Registration Form</a>
+</body>
+</html>

@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+
+    <script>
+        function validateForm() {
+
+            var name = document.getElementById("name").value;
+            var pass = document.getElementById("pass").value;
+
+            // Name Validation
+            var pattern = /^[A-Za-z ]+$/;
+
+            if (!pattern.test(name) || name.trim().length < 6) {
+                alert("Name must contain alphabets and at least 6 characters");
+                return false;
+            }
+
+            // Password Validation
+            if (pass.length < 6) {
+                alert("Password must be at least 6 characters long");
+                return false;
+            }
+
+            alert("Registration Successful!");
+            return true;
+        }
+    </script>
+
+</head>
+
+<body>
+
+<table border="1" cellspacing="0" width="850" height="600">
+
+    <tr bgcolor="#8E7AB5" align="center">
+        <td>
+            <a href="https://recbanda.ac.in">
+                <img src="https://recbanda.ac.in/public/uploads/2016/11/about_logo.png"
+                alt="College Logo" width="100" height="100">
+            </a>
+        </td>
+
+        <td colspan="4">
+            <h1>Rajkiya Engineering College, Banda</h1>
+        </td>
+    </tr>
+
+    <tr bgcolor="#E6DDF2" align="center">
+        <td><a href="index.html">Home</a></td>
+        <td><a href="login.html">Login</a></td>
+        <td><a href="registration.html">Registration</a></td>
+        <td><a href="catalogue.html">Catalogue</a></td>
+        <td><a href="cart.html">Cart</a></td>
+    </tr>
+
+    <tr align="center">
+               <td colspan="5" style="background-image: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), url('https://recbanda.ac.in/public/uploads/2016/11/about_logo.png'); background-repeat: no-repeat; background-position: center; background-size:300px">
+
+            <h1>Registration Form</h1>
+
+            <fieldset style="width: fit-content; margin:0 auto;">
+
+                <form onsubmit="return validateForm()">
+
+                    <br/>
+
+                    <label for="name">Name:</label>
+                    <input type="text" id="name">
+
+                    <br/><br/>
+
+                    <label for="pass">Password:</label>
+                    <input type="password" id="pass">
+
+                    <br/><br/>
+
+                    <button type="submit">Submit</button>
+
+                </form>
+
+            </fieldset>
+
+        </td>
+    </tr>
+
+</table>
+<hr>
+<a href="/Web-Development/01_HTML/College/10_js.html">~Program 10</a>
+<br/>
+<a href="/Web-Development/01_HTML/College/registration.html">~Registration Form</a>
+</body>
+</html>
